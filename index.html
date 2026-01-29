@@ -33,12 +33,10 @@ header p{
 /* GALERI GRID */
 .gallery{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  grid-template-columns:repeat(5, 1fr);
   gap:18px;
   padding:30px;
 }
-
-/* FOTO */
 .gallery img{
   width:100%;
   border-radius:16px;
@@ -48,6 +46,14 @@ header p{
 .gallery img:hover{
   transform:scale(1.05);
   box-shadow:0 20px 40px rgba(137,168,178,0.8);
+}
+
+.glass-strong{
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(10px);
+  border-radius:18px;
+  padding:30px;
+  box-shadow:0 15px 40px rgba(0,0,0,.15);
 }
 
 /* BACK BUTTON */
@@ -82,19 +88,71 @@ footer{
 </header>
 
 <section class="gallery">
-  <img src="img1.jpg">
-  <img src="img2.jpg">
-  <img src="img3.jpg">
-  <img src="img4.jpg">
+
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVcbSNVO53tJKM48ZCyI6Bw7cA2NV9oaUG9z_A1Z8EyJyS0vUjeC0TBmk2aOqS6Ckny5nLD9G1XPzdkySiH3wMrCQiCOmK5HAnGXPusvf5JsLkw17RNX6266ygjB1uY7RrVIcFPNJpFDHtcNkvm57lXlemwORq1gVlh8nUiEpnUNbtWSLdG-HjwkVEgro/s3508/peta-01.png" alt="">
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjrZHJEqw1L_vV2GL-4RltcYh-zCzE_kKrETPU7V1YXSCI-pxpJKV4x1nWvUcVSF1G-3vmuwhUqSVbuJnmdtnpZOUd6TU09S8i6BAYx_As0z8bK490EUi-_lS-xES11HBCXjlPgeKnS65uMQoCFc92Pa9vqnkfR5GvPUjWSZVfaF7Ikmy_W1Rw2y9FjEX8" alt="">
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgoRSU5F-FnDu40rq2b2icGhre8LGkKG8hL2FCvNh5a6K3ClF-9LV-iGEp7WW0P-W3rT1TbwK3sPhFX9KaUsiwu0dwq2qzb4CkUATMDHPHbiG71BxcwGWGuLrzhf9nBAZw3gPjMRebRvpNxw5Iocj5G2ZUxhKbyLJp03lCC_cLxEycJ_EAfAj-Ici4NC8Q" alt="">
+
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgeg8JOctqk0OApec2fy1lTJeIRMHRkyIuiNn7P4qm-9EHzOYqJ23U-shNCuG_ZmGD8CAvuhqpZANSQjhSxwDwzZXiaXs9u07wWMT8Lwsapl9EhsO-1QyFA0g3ToZft-neFlAQ7ZKA3E6YubcBWeAnP46zUH0STcK3tmQsmfjvCHpvtajiDX2Oty-mIKu4" alt="">
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjbxULTPx_t9ZknWuQIkka9xEYHdgstiVlG8Mufob9PSuLD3HVZZ5F_rXoifMLOeJwI5xIevlhSoy8CuCUeV8XfUiUYV2dvqp_Z-noGQPww2K_ifAruh_uqXsdLq70p4BZ19ZhCb76GpRuCBI281OaUaVDCX4fUqQvEqHuMazrKiUK1lMNB0XX8R3kC66k" alt="">
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgHW_XFvb5Pe3B7ro2g3Rax25qfw5NXbNyQstlchv2XpXKX-6U8BxChDAtP31yhU5HxOT3FziU82RX_ISSxn-hQXSkbD1HhsLArF_u31eGsRBT8pHpkNCTAMgD1rX7Pm_U3a_wXtLBYWoj0kYlb_u8Ai7LgvO2uC9a1-UxKhQRGAdvoutwUsZEcbGSdF-8" alt="">
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgnSSX3R_cpwodsSiuhUKCrU4-07Nsx_j07mSQfhaheN0HXD69NhEJVPofyRLPbLZYidmcovkfS_1mNJOjs0RM0DOO3tErhXmuq-14IpmDfd1warO6xtMoifPVlTbRhvJRXoAUg3CGdCTNqf6TJ2kc24NeGkgkCwuoL77MFSgp97reHRbRXkjbtfFojMVY" alt="">
+  <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgbmgHGpFYU6yWaluNjhWgtWWsj_wPWIqhik25R40Om7LmRgKFaz0kZfYVTAxG4zni39bZzh9b5XFQ28oI3lDAfMii3K7O8wJecO2LOWd-SbW-g0VV48UHFWmcsGprYy_Wj2FD2L9srjjekAyWNFQg25QsDByDuh0QL_HlH9UP0X9a5A-AHBAhc0_OtA7A" alt="">
 </section>
 
-<div style="text-align:center;">
-  <a href="../index.html" class="back">← Kembali</a>
+<div style="max-width:420px;margin:70px auto 40px;text-align:center;" class="glass-strong">
+  <p style="font-size:28px;font-family:serif;letter-spacing:1.5px;color:#1E4B6E;">
+    dan masih banyak lagi🙏
+  </p>
+  <span style="font-size:14px;color:#ffffff;">
+  </span>
 </div>
 
-<footer>
-  Alhamdulillah ✨
+
+<div style="text-align:center;">
+  <a href="https://abizartempe11-cloud.github.io/pengumpulan/" class="back">← Kembali</a>
+</div>
+
+<footer style="
+  background:linear-gradient(180deg,#f7f3ef,#ece4dc);
+  padding:70px 20px;
+  text-align:center;
+  color:#5b4636;
+">
+
+  <div style="max-width:900px;margin:auto;">
+
+    <p style="
+      font-size:28px;
+      font-family:serif;
+      margin-bottom:14px;
+      letter-spacing:1px;">
+      لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ
+    </p>
+
+    <p style="
+      font-size:15px;
+      opacity:.8;
+      margin-bottom:28px;">
+      “Jika kalian bersyukur, pasti Aku akan menambah nikmat kepada kalian.”
+      <br>(QS. Ibrahim : 7)
+    </p>
+
+    <hr style="
+      width:80px;
+      margin:24px auto;
+      border:none;
+      border-top:1px solid #cdbba7;
+    ">
+
+    <p style="font-size:13px; opacity:.7;">
+      © 2026 • Dibangun dengan rasa syukur  
+      <br>Alhamdulillah 🤍
+    </p>
+
+  </div>
 </footer>
+
 
 </body>
 </html>
